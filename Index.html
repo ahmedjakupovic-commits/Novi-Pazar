@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+
+<html>
+
+<body>
+
+<h1>Novi Pazar 📸</h1>
+
+<p>Dozvoli kameru ako želiš da napraviš sliku.</p>
+
+<button onclick="kamera()">Pokreni kameru</button>
+
+<br><br>
+
+<video id="video" width="300" autoplay></video>
+
+<script>
+
+async function kamera(){
+
+ const stream = await navigator.mediaDevices.getUserMedia({video:true});
+
+ document.getElementById("video").srcObject = stream;
+
+}
+
+</script>
+
+</body>
+
+</html>
